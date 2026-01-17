@@ -238,7 +238,6 @@
     (ok true)
   )
 )
-
 ;; Reject a submission
 (define-public (reject-submission (submission-id uint))
   (let
