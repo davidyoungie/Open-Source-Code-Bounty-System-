@@ -50,7 +50,6 @@
     submitted-at: uint
   }
 )
-
 (define-map bounty-submissions
   { bounty-id: uint, submitter: principal }
   uint
