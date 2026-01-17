@@ -201,7 +201,6 @@
     (ok submission-id)
   )
 )
-
 ;; Approve a submission and award bounty
 (define-public (approve-submission (submission-id uint))
   (let
