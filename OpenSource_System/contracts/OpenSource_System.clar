@@ -118,7 +118,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new bounty
 (define-public (create-bounty 
     (title (string-ascii 100))
