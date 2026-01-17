@@ -257,7 +257,6 @@
     (ok true)
   )
 )
-
 ;; Cancel a bounty and refund
 (define-public (cancel-bounty (bounty-id uint))
   (let
