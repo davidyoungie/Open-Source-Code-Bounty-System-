@@ -158,7 +158,6 @@
     (ok bounty-id)
   )
 )
-
 ;; Submit a solution to a bounty
 (define-public (submit-solution
     (bounty-id uint)
