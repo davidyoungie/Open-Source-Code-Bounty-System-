@@ -50,7 +50,6 @@
     submitted-at: uint
   }
 )
-
 (define-map bounty-submissions
   { bounty-id: uint, submitter: principal }
   uint
@@ -119,7 +118,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new bounty
 (define-public (create-bounty 
     (title (string-ascii 100))
@@ -160,7 +158,6 @@
     (ok bounty-id)
   )
 )
-
 ;; Submit a solution to a bounty
 (define-public (submit-solution
     (bounty-id uint)
@@ -204,7 +201,6 @@
     (ok submission-id)
   )
 )
-
 ;; Approve a submission and award bounty
 (define-public (approve-submission (submission-id uint))
   (let
@@ -242,7 +238,6 @@
     (ok true)
   )
 )
-
 ;; Reject a submission
 (define-public (reject-submission (submission-id uint))
   (let
@@ -262,7 +257,6 @@
     (ok true)
   )
 )
-
 ;; Cancel a bounty and refund
 (define-public (cancel-bounty (bounty-id uint))
   (let
@@ -288,7 +282,6 @@
     (ok true)
   )
 )
-
 ;; Update platform fee (owner only)
 (define-public (set-platform-fee (new-fee uint))
   (begin
